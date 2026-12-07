@@ -19,5 +19,7 @@ Following these steps, you should be able to see all contained plugins in the Av
 No Plugins will be installed, you have just made them available. You can now select which of these plugins you actually want to install.
 
 ## [AcousticKitty](https://github.com/sunnie-sunday/AcousticKitty)
-- The all-in-one counterintelligence plugin for finding Echo stalkers.
-- Builds a local cache of Lodestone IDs from nearby players for an audit queue.
+- The all-in-one counterintelligence plugin for detecting EchoVault stalkers.
+
+## [SunnieScan](https://github.com/sunnie-sunday/SunnieScan)
+- Nearby player scanning plugin.

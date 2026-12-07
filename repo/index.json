@@ -3,7 +3,7 @@
 		"Author": "Sunnie Sunday",
 		"Name": "Acoustic Kitty",
 		"InternalName": "AcousticKitty",
-		"AssemblyVersion": "0.3.2.0",
+		"AssemblyVersion": "0.3.3.0",
 		"Description": "Cross-references nearby in-game characters against their Lodestone profile, and flags known EchoVault sightings contributors (stalkers) from a list bundled with the plugin.",
 		"ApplicableVersion": "any",
 		"RepoUrl": "https://github.com/sunnie-sunday/AcousticKitty",
@@ -21,15 +21,15 @@
 		"IconUrl": "https://raw.githubusercontent.com/sunnie-sunday/AcousticKitty/main/images/icon.png",
 		"Punchline": "Counterintelligence plugin.",
 		"AcceptsFeedback": true,
-		"DownloadLinkInstall": "https://github.com/sunnie-sunday/AcousticKitty/releases/download/v0.3.2/latest.zip",
-		"DownloadLinkUpdate": "https://github.com/sunnie-sunday/AcousticKitty/releases/download/v0.3.2/latest.zip",
-		"DownloadCount": 76
+		"DownloadLinkInstall": "https://github.com/sunnie-sunday/AcousticKitty/releases/download/v0.3.3/latest.zip",
+		"DownloadLinkUpdate": "https://github.com/sunnie-sunday/AcousticKitty/releases/download/v0.3.3/latest.zip",
+		"DownloadCount": 94
 	},
 	{
 		"Author": "Sunnie Sunday",
 		"Name": "Sunnie Scan",
 		"InternalName": "SunnieScan",
-		"AssemblyVersion": "2.0.0.0",
+		"AssemblyVersion": "3.0.0.0",
 		"Description": "Scans and logs nearby player characters to a JSON file. To be used as a source with other tools to parse or import that data.",
 		"ApplicableVersion": "any",
 		"RepoUrl": "https://github.com/sunnie-sunday/SunnieScan",
@@ -45,8 +45,8 @@
 		"IconUrl": "https://raw.githubusercontent.com/sunnie-sunday/SunnieScan/main/images/icon.png",
 		"Punchline": "Dumps nearby player characters to a JSON file.",
 		"AcceptsFeedback": true,
-		"DownloadLinkInstall": "https://github.com/sunnie-sunday/SunnieScan/releases/download/v2.0.0/latest.zip",
-		"DownloadLinkUpdate": "https://github.com/sunnie-sunday/SunnieScan/releases/download/v2.0.0/latest.zip",
-		"DownloadCount": 0
+		"DownloadLinkInstall": "https://github.com/sunnie-sunday/SunnieScan/releases/download/v3.0.0/latest.zip",
+		"DownloadLinkUpdate": "https://github.com/sunnie-sunday/SunnieScan/releases/download/v3.0.0/latest.zip",
+		"DownloadCount": 2
 	}
 ]
